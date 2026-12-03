@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "name": "tico emulator modules",
+  "description": "Official tico 3.0.x emulator modules (mGBA, Gambatte, FCEUmm, Snes9x, Genesis Plus GX, Mupen64Plus, DuckStation, PPSSPP, DraStic, FinalBurn Neo) mirrored for the tico Store.",
+  "packages": [
+    {
+      "id": "mgba",
+      "name": "mGBA",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "Game Boy Advance emulator module",
+      "description": "mGBA for tico (Game Boy Advance). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "gba"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-mgba-module.zip",
+      "size": 11648673,
+      "sha256": "c4fc58373ae992c76ebe754500e4e8b43b589f1a7ecbb5d9f297a1e461f1d42c"
+    },
+    {
+      "id": "gambatte",
+      "name": "Gambatte",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "Game Boy and Game Boy Color emulator module",
+      "description": "Gambatte for tico (Game Boy / Color). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "gb"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-gambatte-module.zip",
+      "size": 11668346,
+      "sha256": "aa3ac90a129df57d2bf768d340614ee6f70429003c2924bbb06b9fc46de34203"
+    },
+    {
+      "id": "fceumm",
+      "name": "FCEUmm",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "NES and Famicom Disk System emulator module",
+      "description": "FCEUmm for tico (NES). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "nes"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-fceumm-module.zip",
+      "size": 12307291,
+      "sha256": "0d307530d9620e53a08c7911b4042ee8e87edc7dc0fbca6dbfa5e5af841f5f49"
+    },
+    {
+      "id": "snes9x",
+      "name": "Snes9x",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "Super Nintendo emulator module",
+      "description": "Snes9x for tico (SNES). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "snes"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-snes9x-module.zip",
+      "size": 12238312,
+      "sha256": "e8ff2533dbb474ca95f0692d73679e241b0867b4a727c68248aab84337dccd9f"
+    },
+    {
+      "id": "genesis_plus_gx",
+      "name": "Genesis Plus GX",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "Mega Drive, Master System, Game Gear and Sega CD emulator module",
+      "description": "Genesis Plus GX for tico (Mega Drive / Genesis). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "genesis"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-genesisplusgx-module.zip",
+      "size": 12545520,
+      "sha256": "f68d777eb96bf97275823eda386407ea063d54518132f804d12dc7aba31af8a0"
+    },
+    {
+      "id": "mupen64plus",
+      "name": "Mupen64Plus",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "Nintendo 64 emulator module",
+      "description": "Mupen64Plus for tico (Nintendo 64). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "n64"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-mupen64plus-module.zip",
+      "size": 17212902,
+      "sha256": "c66b4b72da355b92c3711e306e6f550abc62d02ab6e62680f55d5a5bf1bbb827"
+    },
+    {
+      "id": "duckstation",
+      "name": "DuckStation",
+      "type": "module",
+      "version": "3.0.0",
+      "author": "ticohq",
+      "tagline": "PlayStation emulator module",
+      "description": "DuckStation for tico (PlayStation). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "psx"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-duckstation-module.zip",
+      "size": 26414001,
+      "sha256": "1c510c5dc88f4b9459287b435a82c4c5a578c5a953f8e2593ba71a3eacc225a9"
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "type": "module",
+      "version": "3.0.0",
+      "author": "ticohq",
+      "tagline": "PSP emulator module",
+      "description": "PPSSPP for tico (PSP). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "psp"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-ppsspp-module.zip",
+      "size": 26796853,
+      "sha256": "eef7439c47eef51084783cbdcad78738de65da32b5b4efe63a44cc7bcb05b55b"
+    },
+    {
+      "id": "drastic",
+      "name": "DraStic",
+      "type": "module",
+      "version": "3.0.0",
+      "author": "ticohq",
+      "tagline": "Nintendo DS emulator module",
+      "description": "DraStic for tico (Nintendo DS). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "nds"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-drastic-module.zip",
+      "size": 14590150,
+      "sha256": "16fc207df465e379a2472569cacb5b3344a6890af6a81c9b5b5bc88a1db8e904"
+    },
+    {
+      "id": "fbneo",
+      "name": "FinalBurn Neo",
+      "type": "module",
+      "version": "3.0.2",
+      "author": "ticohq",
+      "tagline": "Arcade emulator module",
+      "description": "FinalBurn Neo for tico (Arcade). Official 3.0.x module build from ticohq.",
+      "tags": [
+        "emulator",
+        "arcade"
+      ],
+      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-fbneo-module.zip",
+      "size": 27549672,
+      "sha256": "4b9dea25991663defafaadbde8620d7f000fcce30f1f4a9e5808141de54d2a93"
+    }
+  ]
+}
