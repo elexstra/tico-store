@@ -15,7 +15,7 @@
         "emulator",
         "gba"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-mgba-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-mgba-module.zip",
       "size": 11648673,
       "sha256": "c4fc58373ae992c76ebe754500e4e8b43b589f1a7ecbb5d9f297a1e461f1d42c"
     },
@@ -31,7 +31,7 @@
         "emulator",
         "gb"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-gambatte-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-gambatte-module.zip",
       "size": 11668346,
       "sha256": "aa3ac90a129df57d2bf768d340614ee6f70429003c2924bbb06b9fc46de34203"
     },
@@ -47,7 +47,7 @@
         "emulator",
         "nes"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-fceumm-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-fceumm-module.zip",
       "size": 12307291,
       "sha256": "0d307530d9620e53a08c7911b4042ee8e87edc7dc0fbca6dbfa5e5af841f5f49"
     },
@@ -63,7 +63,7 @@
         "emulator",
         "snes"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-snes9x-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-snes9x-module.zip",
       "size": 12238312,
       "sha256": "e8ff2533dbb474ca95f0692d73679e241b0867b4a727c68248aab84337dccd9f"
     },
@@ -79,7 +79,7 @@
         "emulator",
         "genesis"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-genesisplusgx-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-genesisplusgx-module.zip",
       "size": 12545520,
       "sha256": "f68d777eb96bf97275823eda386407ea063d54518132f804d12dc7aba31af8a0"
     },
@@ -95,7 +95,7 @@
         "emulator",
         "n64"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-mupen64plus-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-mupen64plus-module.zip",
       "size": 17212902,
       "sha256": "c66b4b72da355b92c3711e306e6f550abc62d02ab6e62680f55d5a5bf1bbb827"
     },
@@ -111,7 +111,7 @@
         "emulator",
         "psx"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-duckstation-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-duckstation-module.zip",
       "size": 26414001,
       "sha256": "1c510c5dc88f4b9459287b435a82c4c5a578c5a953f8e2593ba71a3eacc225a9"
     },
@@ -127,7 +127,7 @@
         "emulator",
         "psp"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-ppsspp-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-ppsspp-module.zip",
       "size": 26796853,
       "sha256": "eef7439c47eef51084783cbdcad78738de65da32b5b4efe63a44cc7bcb05b55b"
     },
@@ -143,7 +143,7 @@
         "emulator",
         "nds"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-drastic-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-drastic-module.zip",
       "size": 14590150,
       "sha256": "16fc207df465e379a2472569cacb5b3344a6890af6a81c9b5b5bc88a1db8e904"
     },
@@ -159,7 +159,7 @@
         "emulator",
         "arcade"
       ],
-      "url": "https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-fbneo-module.zip",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/elexstra/tico-store/main/files/tico-fbneo-module.zip",
       "size": 27549672,
       "sha256": "4b9dea25991663defafaadbde8620d7f000fcce30f1f4a9e5808141de54d2a93"
     }
